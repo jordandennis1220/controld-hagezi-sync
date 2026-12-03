@@ -25,7 +25,7 @@ dry_run = false
 
 [profiles]
 # Exact names of your ControlD profiles (case-sensitive).
-names = ["Tesla", "Kids", "Friends", "Adults"]
+names = ["ControlD"]
 
 # =============================================================================
 # FOLDER DEFINITIONS
@@ -35,11 +35,21 @@ names = ["Tesla", "Kids", "Friends", "Adults"]
 # =============================================================================
 
 [folders]
-"Badware Hoster"         = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/badware-hoster-folder.json"
-"Most Abused TLDs"       = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-combined-folder.json"
-"No Safesearch Support"  = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/nosafesearch-folder.json"
-"Referral Allow" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/referral-allow-folder.json"
-"META Tracker Allow"     = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/meta-tracker-allow-folder.json"
+"Badware Hoster"         = "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/badware-hoster-folder.json"
+"Most Abused TLDs"       = "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/spam-tlds-combined-folder.json"
+"Spam IDNs"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/spam-idns-folder.json"
+"META Tracker allow"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/meta-tracker-allow-folder.json"
+"Referral"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/referral-allow-folder.json"
+"Microsoft Tracker allow"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/microsoft-allow-folder.json"
+"Amazon Tracker"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/native-tracker-amazon-folder.json"
+"Apple Tracker"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/native-tracker-apple-folder.json"
+"Huawei Tracker"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/native-tracker-huawei-folder.json"
+"LG webOS Tracker"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/native-tracker-lgwebos-folder.json"
+"Microsoft Tracker"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/native-tracker-microsoft-folder.json"
+"Roku Tracker"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/native-tracker-roku-folder.json"
+"Samsung Tracker"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/native-tracker-samsung-folder.json"
+"Tiktok Tracker - aggressive"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/native-tracker-tiktok-aggressive-folder.json"
+"Xiaomi Tracker"       =  "https://raw.githubusercontent.com/hagezi/dns-blocklists/blob/main/controld/native-tracker-xiaomi-folder.json"
 
 # =============================================================================
 # PROFILE → FOLDER MAPPINGS
@@ -49,22 +59,19 @@ names = ["Tesla", "Kids", "Friends", "Adults"]
 # =============================================================================
 
 [profile_folders]
-Tesla   = ["Badware Hoster", "Most Abused TLDs"]
-Kids    = [
+ControlD    = [
   "Badware Hoster",
   "Most Abused TLDs",
-  "No Safesearch Support",
-  "Referral Allow"
-]
-Friends = [
-  "Badware Hoster",
-  "Most Abused TLDs",
-  "Referral Allow",
-  "META Tracker Allow"
-]
-Adults  = [
-  "Badware Hoster",
-  "Most Abused TLDs",
-  "Referral Allow",
-  "META Tracker Allow"
-]
+  "Spam IDNs",
+  "META Tracker allow",
+  "Referral",
+  "Microsoft Tracker allow",
+  "Amazon Tracker",
+  "Huawei Tracker",
+  "LG webOS Tracker",
+  "Microsoft Tracker",
+  "Roku Tracker",
+  "Samsung Tracker",
+  "Tiktok Tracker - aggressive",
+  "Xiaomi Tracker"
+  ]
